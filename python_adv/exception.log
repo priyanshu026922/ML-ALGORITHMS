@@ -1,0 +1,60 @@
+2025-08-02 16:49:28,103 - ERROR - divide by zero
+Traceback (most recent call last):
+  File "C:\Users\BIT\AppData\Local\Temp\ipykernel_10288\26837273.py", line 16, in basic_logger
+    1/0
+    ~^~
+ZeroDivisionError: division by zero
+2025-08-02 16:50:14,816 - ERROR - divide by zero
+Traceback (most recent call last):
+  File "C:\Users\BIT\AppData\Local\Temp\ipykernel_10288\2261334830.py", line 16, in basic_logger
+    X=1/0
+      ~^~
+ZeroDivisionError: division by zero
+2025-08-02 16:50:14,816 - ERROR - divide by zero
+Traceback (most recent call last):
+  File "C:\Users\BIT\AppData\Local\Temp\ipykernel_10288\2261334830.py", line 16, in basic_logger
+    X=1/0
+      ~^~
+ZeroDivisionError: division by zero
+2025-08-02 16:52:39,017 - ERROR - divide by zero
+Traceback (most recent call last):
+  File "C:\Users\BIT\AppData\Local\Temp\ipykernel_10288\1448235427.py", line 16, in basic_logger
+    X=1/0
+      ~^~
+ZeroDivisionError: division by zero
+2025-08-02 16:52:39,017 - ERROR - divide by zero
+Traceback (most recent call last):
+  File "C:\Users\BIT\AppData\Local\Temp\ipykernel_10288\1448235427.py", line 16, in basic_logger
+    X=1/0
+      ~^~
+ZeroDivisionError: division by zero
+2025-08-02 16:52:39,017 - ERROR - divide by zero
+Traceback (most recent call last):
+  File "C:\Users\BIT\AppData\Local\Temp\ipykernel_10288\1448235427.py", line 16, in basic_logger
+    X=1/0
+      ~^~
+ZeroDivisionError: division by zero
+2025-08-02 16:52:54,278 - ERROR - divide by zero
+Traceback (most recent call last):
+  File "C:\Users\BIT\AppData\Local\Temp\ipykernel_10288\3803523948.py", line 16, in basic_logger
+    X=1/0
+      ~^~
+ZeroDivisionError: division by zero
+2025-08-02 16:52:54,278 - ERROR - divide by zero
+Traceback (most recent call last):
+  File "C:\Users\BIT\AppData\Local\Temp\ipykernel_10288\3803523948.py", line 16, in basic_logger
+    X=1/0
+      ~^~
+ZeroDivisionError: division by zero
+2025-08-02 16:52:54,278 - ERROR - divide by zero
+Traceback (most recent call last):
+  File "C:\Users\BIT\AppData\Local\Temp\ipykernel_10288\3803523948.py", line 16, in basic_logger
+    X=1/0
+      ~^~
+ZeroDivisionError: division by zero
+2025-08-02 16:52:54,278 - ERROR - divide by zero
+Traceback (most recent call last):
+  File "C:\Users\BIT\AppData\Local\Temp\ipykernel_10288\3803523948.py", line 16, in basic_logger
+    X=1/0
+      ~^~
+ZeroDivisionError: division by zero
